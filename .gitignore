@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 *Zone.Identifier
+week04/backups/
+week04/restore-check/
